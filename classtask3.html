@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class task 3</title>
+    <style>
+        body {
+            background-color: #a099ee;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 1000px;
+        }
+
+        .form-card {
+            background: rgb(240, 226, 226);
+            padding: 50px;
+            border-radius: 20px;
+            width: 90%;
+        }
+
+        label {
+            display: block;
+            font-size: 18px;
+            font-weight: 600px;
+            color: #060000;
+            margin-bottom: 8px;
+            margin-top: 15px;
+        }
+
+
+        input[type="text"],
+        input[type="password"],
+        select {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid black;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
+
+        .input-error {
+            border: 2px solid red !important;
+        }
+
+        .error-msg {
+            color: red;
+            font-size: 14px;
+            margin-top: 5px;
+            display: block;
+        }
+
+        .hint {
+            font-size: 14px;
+            color: black;
+            margin-top: 4px;
+            display: block;
+        }
+
+        .checkbox-group,
+        .radio-group {
+            margin-top: 20px;
+        }
+
+        .radio-group label,
+        .checkbox-group label {
+            display: inline-block;
+            margin-left: 8px;
+            margin-top: 5px;
+            cursor: pointer;
+        }
+
+        .button-group {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+
+        .btn-cancel {
+            background: rgb(255, 255, 255);
+            border: none;
+            color: #7B61FF;
+            padding: 10px 30px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 45%;
+        }
+
+        .btn-next {
+            background: #7B61FF;
+            border: none;
+            color: white;
+            padding: 10px 30px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 45%;
+        }
+
+        .btn-cancel:hover {
+            background: #7B61FF;
+            color: #ffffff;
+        }
+
+        .btn-next:hover {
+            background: #fcfcfc;
+            color: #7B61FF;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="form-card">
+            <form action="">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Enter Username">
+
+                <label for="pass">Password</label>
+                <input type="password" id="pass" placeholder="Enter your Password">
+                <span class="hint">Your password is between 4 and 12 characters</span>
+
+                <label for="text">Input Text Label</label>
+                <div class="error-box">
+                    <input type="text" placeholder="Typing |" class="input-error">
+                    <span class="error-msg">error message informing me of a problem</span>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+
+                <div class="radio-group">
+                    <input type="radio" name="selection" id="sel1">
+                    <label for="sel1">Radio selection 1</label>
+
+                    <input type="radio" name="selection" id="sel2" checked>
+                    <label for="sel2">Radio selection 2</label>
+
+                    <input type="radio" name="selection" id="sel3">
+                    <label for="sel3">Radio selection 3</label>
+                </div>
+
+                <label>Dropdown Title</label>
+                <select name="title" id="title">
+                    <option value="Dropdown Option">Dropdown Option</option>
+                    <option value="Dropdown Option 1">Dropdown Option 1</option>
+                    <option value="Dropdown Option 2">Dropdown Option 2</option>
+                </select>
+
+                <div class="button-group">
+                    <input type="button" value="Cancel" class="btn-cancel">
+                    <input type="button" value="Next" class="btn-next">
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+
+</html>
